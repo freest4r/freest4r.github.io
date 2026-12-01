@@ -1,336 +1,266 @@
-<!doctype html>
-<html lang="en">
+<html>
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Jonghyuk Song — Ph.D. in Computer Science and Engineering, data-driven security researcher, and independent systematic trading researcher.">
-<title>Jonghyuk Song | Curriculum Vitae</title>
-<style>
-  :root {
-    --ink: #1b1f24;
-    --muted: #5b6470;
-    --rule: #c9ced4;
-    --accent: #1f3a5f;
-    --serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
-    --sans: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
-  }
-  * { box-sizing: border-box; }
-  html { background: #f3f4f6; }
-  body {
-    margin: 32px auto; max-width: 860px; padding: 48px 56px 56px;
-    background: #fff; color: var(--ink);
-    font: 14.5px/1.5 var(--serif);
-    box-shadow: 0 1px 3px rgba(0,0,0,.08);
-  }
-  a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--rule); }
-  a:hover { border-bottom-color: var(--accent); color: var(--accent); }
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-126019207-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
 
-  /* Header */
-  header { text-align: center; padding-bottom: 14px; border-bottom: 1.5px solid var(--ink); }
-  h1 { margin: 0; font-size: 30px; font-weight: 600; letter-spacing: .02em; }
-  .contact { font-family: var(--sans); font-size: 12.5px; color: var(--muted); }
-  .contact span + span::before { content: "·"; margin: 0 9px; color: var(--rule); }
-
-  .summary { margin: 16px 0 0; text-align: justify; hyphens: auto; }
-  .summary p { margin: 0 0 7px; }
-  .summary p:last-child { margin-bottom: 0; }
-  .summary span { display: block; }
-
-  /* Sections */
-  section { margin-top: 22px; }
-  h2 {
-    margin: 0 0 10px; padding-bottom: 3px; border-bottom: 1px solid var(--rule);
-    font-family: var(--sans); font-size: 12.5px; font-weight: 700;
-    letter-spacing: .14em; text-transform: uppercase; color: var(--accent);
-  }
-  .entry { margin: 0 0 12px; break-inside: avoid; }
-  .entry:last-child { margin-bottom: 0; }
-  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
-  .row > :first-child { min-width: 0; }
-  .date { flex-shrink: 0; white-space: nowrap; font-family: var(--sans); font-size: 12.5px; color: var(--muted); }
-  h3 { margin: 0; font-size: 14.5px; font-weight: 700; }
-  .role { font-style: italic; }
-  .sub { margin: 1px 0 0; color: var(--muted); font-size: 13.5px; }
-  .note { margin: 2px 0 0; font-family: var(--sans); font-size: 11.5px; color: var(--muted); font-style: italic; }
-  ul { margin: 4px 0 0; padding-left: 18px; }
-  li { margin: 2px 0; }
-  li::marker { color: var(--muted); }
-
-  /* Publications */
-  .pub-title { font-weight: 700; }
-  .venue { font-style: italic; }
-  .venue b { font-style: normal; }
-  .tag { font-family: var(--sans); font-size: 11.5px; color: var(--muted); }
-
-  /* Compact lists */
-  .compact { list-style: none; padding: 0; }
-  .compact li { margin: 3px 0; }
-  .skills { list-style: none; padding: 0; }
-  .skills li { display: grid; grid-template-columns: 170px 1fr; gap: 12px; margin: 3px 0; }
-  .skills strong { font-weight: 700; }
-  .cve { font-family: var(--sans); font-size: 11.5px; color: var(--muted); line-height: 1.6; }
-  .cve a { white-space: nowrap; }
-
-  @media (max-width: 650px) {
-    body { margin: 0; padding: 26px 20px; font-size: 14px; box-shadow: none; }
-    .row { flex-direction: column; gap: 0; }
-    .skills li { grid-template-columns: 1fr; gap: 0; }
-  }
-  @page { size: A4; margin: 14mm 15mm; }
-  @media print {
-    html { background: #fff; }
-    body { margin: 0; max-width: none; padding: 0; box-shadow: none; font-size: 9.8pt; line-height: 1.4; }
-    h1 { font-size: 21pt; }
-    .contact, .date { font-size: 8.8pt; }
-    h2 { font-size: 9pt; break-after: avoid; }
-    h3 { font-size: 9.8pt; }
-    .sub { font-size: 9.3pt; }
-    .note, .tag, .cve { font-size: 8.3pt; }
-    section { margin-top: 15px; }
-    .entry { margin-bottom: 9px; }
-    a { border-bottom: none; }
-    p, li { orphans: 2; widows: 2; }
-  }
-</style>
+  gtag('config', 'UA-126019207-1');
+</script>
+    <title> Jonghyuk Song </title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <link rel="stylesheet" href="screen.css" />
 </head>
+
 <body>
 
-<header>
-  <h1>Jonghyuk Song</h1>
-  <div class="contact">
-    <span><a href="mailto:jonghyk.song@gmail.com">jonghyk.song@gmail.com</a></span>
-    <span><a href="https://www.linkedin.com/in/jonghyuksong/" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
-    <span><a href="https://scholar.google.com/citations?hl=en&amp;user=-7JRhvIAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a></span>
-  </div>
-</header>
 
-<div class="summary">
-    <p><b>Computer Science and Engineering Ph.D.</b>
-    <span>Data-driven security research: extracting signals from large-scale data to detect malicious activity and infer hidden user behavior</span>
-    </p>
-    <p><b>Offensive Security Researcher</b>
-    <span>Penetration testing, fuzzing, and zero-day vulnerability research across automotive and embedded systems</span>
-    </p>
-    <p><b>Independent Systematic Trader</b>
-    <span>Design, backtesting, and evaluation of systematic strategies, with live trading in CME futures and crypto perpetuals</span>
-    </p>
-</div>
+<h1> Jonghyuk Song </h1>
+Security Researcher<br>
+Director of Vehicle Threat Research Laboratory at AUTOCRYPT<br>
+<br>
+Email: jhsong@autocrypt.io, jonghyk.song@gmail.com<br>
+Blog: <a href="https://www.linkedin.com/in/jonghyuksong/">https://www.linkedin.com/in/jonghyuksong/</a>
+<hr>
 
-<section aria-labelledby="h-education">
-  <h2 id="h-education">Education</h2>
-  <div class="entry">
-    <div class="row">
-      <h3>Pohang University of Science and Technology (POSTECH)</h3>
-      <span class="date">Sep. 2008 – Aug. 2015</span>
-    </div>
-    <p class="sub">Ph.D. in Computer Science and Engineering</p>
-    <p class="sub">Dissertation: Exploration and Prevention of Privacy Leaks via Public Information in Social Networks &nbsp;·&nbsp; Advisor: <a href="https://hpc.postech.ac.kr/~jkim" target="_blank" rel="noopener noreferrer">Prof. Jong Kim</a></p>
-  </div>
-  <div class="entry">
-    <div class="row">
-      <h3>Pohang University of Science and Technology (POSTECH)</h3>
-      <span class="date">Mar. 2004 – Aug. 2008</span>
-    </div>
-    <p class="sub">B.S. in Computer Science and Engineering</p>
-  </div>
-</section>
-<section aria-labelledby="h-experience">
-  <h2 id="h-experience">Professional Experience</h2>
+<h2> Experience </h2>
+<ul>
+        <li>Mar. 2021 ~ present: &nbsp;Director of Vehicle Threat Research Laboratory, AUTOCRYPT</li>
+        <li>Sep. 2015 ~ Feb. 2021: &nbsp;Security team, SAMSUNG Research</li>
+</ul>
+<h2> Education </h2>
+<ul>        
+	<li> Sep. 2008 ~ Aug. 2015: &nbsp;Ph.D. in Computer Science &amp; Engineering, POSTECH, Korea </li>
+	<li> Mar. 2004 ~ Aug. 2008: &nbsp;B.S. in Computer Science &amp; Engineering, POSTECH, Korea </li>
+Advisor: <a href="https://hpc.postech.ac.kr/~jkim" target=_blank>Prof. Jong Kim</a> <br />
+</ul>
 
-  <div class="entry">
-    <div class="row">
-      <h3>AUTOCRYPT <span class="role">— Research Lab Director &amp; Vice President</span></h3>
-      <span class="date">Mar. 2021 – Present</span>
-    </div>
-    <ul>
-      <li>Lead automotive security testing teams and develop test methodologies for penetration testing, fuzzing, and security functionality testing</li>
-      <li>Lead the design of a platform to automate and scale security testing</li>
-      <li>Research novel attack methods and discover zero-day vulnerabilities in vehicles and ECUs</li>
-      <li>Design LLM-based multi-agent systems for security workflows (test automation, vulnerability research, CTF problem-solving)</li>
-    </ul>
-  </div>
+<h2> Publications </h2>
+<a href="http://scholar.google.com/citations?hl=en&amp;user=-7JRhvIAAAAJ" target="top">[Google scholar]</a>
+<h3> Conference </h3>
+	<ul><li> 
+    	<b>CrowdTarget: Target-based Detection of Crowdturfing in Online Social Networks</b> [<a href="paper/CrowdTarget.pdf">paper</a>]<br>
+		<b>Jonghyuk Song</b>, Sangho Lee, and Jong Kim<br>
+    	Proceedings of the 22nd ACM SIGSAC Conference on Computer and Communications Security (<b>ACM CCS 2015</b>), Denver, CO, USA, October 12-16, 2015. (128/646=19.8%)
+	</li></ul>
 
-  <div class="entry">
-    <div class="row">
-      <h3>Samsung Research <span class="role">— Security Researcher, Staff Engineer</span></h3>
-      <span class="date">Sep. 2015 – Feb. 2021</span>
-    </div>
-    <ul>
-      <li>Conducted penetration testing and zero-day vulnerability research on smartphones, smart home appliances, network devices, and medical devices</li>
-      <li>Researched blockchain security, uncovering vulnerabilities in Ethereum smart contracts, including exploitable flaws in on-chain pseudo-random number generation</li>
-    </ul>
-  </div>
-</section>  
-<section aria-labelledby="h-quant">
-  <h2 id="h-quant">Independent Quantitative Research &amp; Trading</h2>
+	<ul><li> 
+		Detection of Heap-Spraying Attacks Using String Trace Graph<br>
+		Jaehyeok Song, <b>Jonghyuk Song</b>, Jong Kim<br>
+		The 15th International Workshop on Information Security Applications 15th International Workshop (WISA 2014), Jeju Island, Korea, August 25-27, 2014.
+	</li></ul>
 
-  <div class="entry">
-    <div class="row">
-      <h3>Systematic CME Futures Trading</h3>
-      <span class="date">Jan. 2025 – Present</span>
-    </div>
-    <p class="sub">YesTrader · YesLanguage</p>
-    <ul>
-      <li>Wrote trading strategies in YesLanguage and backtested them across CME futures contracts using parameter sweeps</li>
-      <li>Validated robustness with walk-forward analysis, Monte Carlo simulation, and sensitivity tests on neighboring parameter settings</li>
-      <li>Running a trend-following strategy live on Micro E-mini Nasdaq-100 futures (MNQ) since Jan. 2026</li>
-    </ul>
-  </div>
+	<ul><li> 
+		<b>I Know the Shortened URLs You Clicked on Twitter: Inference Attack using Public Click Analytics and Twitter Metadata</b> [<a href="paper/I Know the Shortened URLs You Clicked on Twitter.pdf">paper</a>]<br>
+		<b>Jonghyuk Song</b>, Sangho Lee, and Jong Kim<br>
+		22nd International World Wide Web Conference (<b>WWW 2013</b>), Rio de Janeiro, Brazil, May 13-17, 2013 (125/831=15.0%) 
+	</li></ul>
 
-  <div class="entry">
-    <div class="row">
-      <h3>Quantitative Research &amp; Trading Platform — Crypto Perpetuals &amp; CME Futures</h3>
-      <span class="date">Sep. 2025 – Present</span>
-    </div>
-    <p class="note">Implemented with AI coding agents (Claude, Codex)</p>
-    <ul>
-      <li>Collected and processed historical market data: Binance perpetuals and CME futures from Databento</li>
-      <li>Designed a modular Python backtesting engine that evaluates combinations of entry, stop-loss, take-profit, and filter rules through parallel grid-search parameter sweeps</li>
-      <li>Screened strategies by profit factor, Sharpe/Sortino ratios, max drawdown, win rate, and trade count</li>
-      <li>Tested robustness and overfitting via in-sample/out-of-sample splits, rolling walk-forward, parameter stability, Monte Carlo simulation, and cost stress tests</li>
-      <li>Running two live trend-following strategies on BTCUSDT perpetual futures since Oct. 2026</li>
-    </ul>
-  </div>
+	<ul><li>
+		<b>Spam Filtering in Twitter using Sender-Receiver Relationship</b> [<a href="paper/Spam_filtering_in_twitter_using_sender_r.pdf">paper</a>]<br>
+		<b>Jonghyuk Song</b>, Sangho Lee, and Jong Kim<br>
+		14th International Symposium on Recent Advances in Intrusion Detection <b>(RAID 2011)</b>, Menlo Park, California, USA September 20-21, 2011. (20/87=23.0%) 
+	</li></ul>
 
-  <div class="entry">
-    <div class="row">
-      <h3>Personal Trading</h3>
-      <span class="date">2016 – Present</span>
-    </div>
-    <ul>
-      <li><strong>Korean markets:</strong> equities, ETFs, and KOSPI 200 futures and options</li>
-      <li><strong>International markets:</strong> equities and ETFs; equity index futures (Nasdaq-100, Nikkei 225, Hang Seng); commodity futures (crude oil, gold)</li>
-      <li><strong>Crypto markets:</strong> spot and futures, including TradFi-linked derivatives</li>
-    </ul>
-  </div>
-</section>
+	
 
+<h3> Journal </h3>
+	<ul><li>
+		<b>Inference Attack on Browsing History of Twitter Users using Public Click Analytics and Twitter Metadata</b><br>
+		<b>Jonghyuk Song</b>, Sangho Lee, and Jong Kim<br>
+		IEEE Transactions on Dependable and Secure Computing (TDSC), 2014 (SCIE)
+	</li></ul>
 
+<h2> Talks </h2>
+	<ul><li>
+                    <b>UDSonCAN Attacks: Discovering Safety-Critical Risks by Fuzzing</b> 
+						<a href="https://www.carhackingvillage.com/defcon-32-talks" target="_blank">[link]</a><br>
+                    Seunghee Han, Soohwan Oh, <b>Jonghyuk Song</b>​<br>
+                    <b>DEFCON32,  Car Hacking Village</b>, LasVegas, Aug. 9-11, 2024
+	</li></ul>
+	<ul><li>
+                    <b>Automotive USB Fuzzing: How to Fuzzing USB in Vehicles to Discover the Real-World Vulnerabilities</b> 
+						<a href="https://www.carhackingvillage.com/defcon31-talks" target="_blank">[link]</a>
+						<a href="https://youtu.be/W_vQ5s1bB30?si=44ah1o_23xIUQOwN" target="_blank">[youtube]</a><br>
+                    Euntae Jang, Donghyeon Jeong, <b>Jonghyuk Song</b><br>
+                    <b>DEFCON31,  Car Hacking Village</b>, LasVegas, Aug. 10-13, 2023
+	</li></ul>
+	<ul><li>
+                    <b>전기차 충전 환경의 사이버보안 이슈</b> <a href="https://www.ksae.org/workshop/202202/program/studygroup.php" target="_blank">[link]</a><br>
+                    <b>Jonghyuk Song</b><br>
+                    한국자동차공학회 추계학술대회 및 전시회, Jeju Island, Nov. 16-19, 2022
+	</li></ul>
+	<ul><li>
+                    <b>Automotive Ethernet Fuzzing: From purchasing ECU to SOME/IP fuzzing</b> 
+						<a href="https://forum.defcon.org/node/242347" target="_blank">[link]</a>
+						<a href="https://youtu.be/sJGJqpflEJI?si=aVN2UV_wCl3UX6Ys" target="_blank">[youtube]</a>
+						<br>
+                    <b>Jonghyuk Song</b>, Soohwan Oh, Woongjo Choi<br>
+                    <b>DEFCON30</b>, LasVegas, Aug. 11-13, 2022
+	</li></ul>
+	<ul><li>
+                    <b>SMART BLACK BOX FUZZING OF UDS CAN</b> 
+						<a href="https://www.carhackingvillage.com/defcon30-talks" target="_blank">[link]</a>
+						<a href="https://youtu.be/TWYE85319u4?si=n6MjibgxQ3akF9rI" target="_blank">[youtube]</a>
+						<br>
+                    Soohwan Oh, <b>Jonghyuk Song</b>, Jeongho Yang<br>
+                    <b>DEFCON30, Car Hacking Village</b>, LasVegas, Aug. 11-13, 2022
+	</li></ul>
 
-<section aria-labelledby="h-pubs">
-  <h2 id="h-pubs">Publications</h2>
+	<ul><li>
+					<b>STEVE: Security Testing Framework for EV Charging Environments</b>
+						<a href="paper/EVS35-STEVE.pdf" target="_blank">[paper]</a>
+						<br>
+					<b>Jonghyuk Song</b>, Jaejo Lee, Hyunwoong Kim, Jaeson Yoo, Kiho Joo<br>
+    				International Electric Vehicle Symposium & Exhibition (EVS35), Oslo, June 13-15, 2022
+	</li></ul>
 
-  <div class="entry">
-    <div class="pub-title">Inference Attack on Browsing History of Twitter Users using Public Click Analytics and Twitter Metadata <a class="tag" href="https://freest4r.github.io/paper/tdsc.pdf" target="_blank" rel="noopener noreferrer">[paper]</a></div>
-    <div class="sub"><b>Jonghyuk Song</b>, Sangho Lee, and Jong Kim · <span class="venue">IEEE Transactions on Dependable and Secure Computing (<b>TDSC</b>), 2016</span></div>
-    <ul>
-      <li>Built a Twitter dataset and monitored click analytics to infer browsing history (219K profiles; 89K shortened URLs)</li>
-      <li>Extracted individual-level signals via time-series snapshot differencing, refined with user activity-time modeling</li>
-    </ul>
-  </div>
+	<ul><li>
+					<b>자동차 보안성 검증기술 소개</b>(Introduction to Verification for Autumotive Security)<br>
+					<b>Jonghyuk Song</b><br>
+    				IoTcube Conference 2021, Seoul, Aug 18-19, 2021
+	</li></ul>
 
-  <div class="entry">
-    <div class="pub-title">CrowdTarget: Target-based Detection of Crowdturfing in Online Social Networks <a class="tag" href="https://freest4r.github.io/paper/CrowdTarget.pdf" target="_blank" rel="noopener noreferrer">[paper]</a></div>
-    <div class="sub"><b>Jonghyuk Song</b>, Sangho Lee, and Jong Kim · <span class="venue">ACM Conference on Computer and Communications Security (<b>CCS</b>), 2015</span></div>
-    <ul>
-      <li>Built a Twitter dataset for detecting crowdturfing (45K tweets; 5.37M retweets; 1.6M accounts)</li>
-      <li>Engineered statistical features and trained scikit-learn classifiers, reaching 98% TPR at 1% FPR</li>
-    </ul>
-  </div>
+	<ul><li>
+					<b>Breaking Pseudo-Random Number Generator in Ethereum Smart Contracts</b><br>
+					<b>Jonghyuk Song</b><br>
+					<b>Codegate</b> 2019, Seoul, March 27, 2019
+	</li></ul>
 
-  <div class="entry">
-    <div class="pub-title">I Know the Shortened URLs You Clicked on Twitter: Inference Attack using Public Click Analytics and Twitter Metadata <a class="tag" href="https://freest4r.github.io/paper/I%20Know%20the%20Shortened%20URLs%20You%20Clicked%20on%20Twitter.pdf" target="_blank" rel="noopener noreferrer">[paper]</a></div>
-    <div class="sub"><b>Jonghyuk Song</b>, Sangho Lee, and Jong Kim · <span class="venue">International World Wide Web Conference (<b>WWW</b>), 2013</span></div>
-    <ul>
-      <li>Monitored click analytics of 84K shortened URLs to infer which users clicked which links</li>
-      <li>Extracted individual-level signals from aggregate alternative data via time-series snapshot differencing</li>
-    </ul>
-  </div>
+	<ul><li>
+					<b>Breaking Pseudo-Random Number Generator in Ethereum Smart Contracts</b> 
+						<a href="https://archive.codeblue.jp/2018/speakers/?content=Jonghyuk_Song" target=_blank>[link]</a><br>
+					<b>Jonghyuk Song</b><br>
+					<b>Codeblue</b> 2018, Tokyo, November 1-2, 2018
+	</li></ul>
 
-  <div class="entry">
-    <div class="pub-title">Spam Filtering in Twitter using Sender-Receiver Relationship <a class="tag" href="https://freest4r.github.io/paper/Spam_filtering_in_twitter_using_sender_r.pdf" target="_blank" rel="noopener noreferrer">[paper]</a></div>
-    <div class="sub"><b>Jonghyuk Song</b>, Sangho Lee, and Jong Kim · <span class="venue">International Symposium on Recent Advances in Intrusion Detection (<b>RAID</b>), 2011</span></div>
-    <ul>
-      <li>Built a large-scale Twitter dataset for spam filtering (268K tweets; 4.3M following and 963K follower records)</li>
-      <li>Engineered graph-based features (shortest-path distance, min-cut, and random walk) and compared classifiers using 10-fold cross-validation</li>
-    </ul>
-  </div>
-</section>
+	<ul><li>
+					<b>이더리움 스마트 컨트랙트에서 발생하는 취약점 소개</b> (Introduction to Ethereum smart contract vulnerabilities)<br>
+					<b>Jonghyuk Song</b><br>
+					KimchiCon2018, Seoul, September 14-15, 2018
+	</li></ul>
 
-<section aria-labelledby="h-skills">
-  <h2 id="h-skills">Technical Skills</h2>
-  <ul class="skills">
-    <li><strong>Programming</strong><span>Python, C/C++, YesLanguage</span></li>
-    <li><strong>Data &amp; ML</strong><span>pandas, NumPy, scikit-learn; feature engineering, classification, cross-validation, time-series analysis</span></li>
-    <li><strong>Strategy Research</strong><span>Backtesting, parameter sweeps, walk-forward analysis, Monte Carlo simulation, robustness and cost stress testing</span></li>
-    <li><strong>AI-Assisted Development</strong><span>Claude Code, Codex; LLM-based multi-agent systems</span></li>
-    <li><strong>Security Research</strong><span>Reverse engineering, binary analysis and exploitation, fuzzing, network protocol analysis, smart contract analysis</span></li>
-    <li><strong>Languages</strong><span>Korean (native), English (professional working proficiency)</span></li>
-  </ul>
-</section>
+<!--
+<h2> Projects </h2>
+	<ul><li> Mar. 2013 ~ Dec. 2013: Context-aware sandboxed browser, SAMSUNG </li></ul>
+	<ul><li> Jul. 2011 ~ Jun. 2012: Code obfuscation algorithm for IC chip security, SAMSUNG </li></ul>
+	<ul><li> Apr. 2011 ~ Oct. 2011: Detecting malicious Android applications, NSRI </li></ul>
+	<ul><li> Mar. 2010 ~ Oct. 2010: Analysis techniques of obfuscated malwares, NSRI </li></ul>
+	<ul><li> Sep. 2009 ~ Feb. 2010: A study on Trend, evolution and next-generation solutions of DDoS attacks, Korea Internet Security Agency (KISA)  </li></ul>
+	<ul><li> Mar. 2009 ~ Oct. 2009: Research on vulnerabilities of Microsoft Windows mobile software, National Security Research Institute (NSRI)  </li></ul>
+-->
+<h2> Honors &amp; Awards </h2>
+	<li> The 1st place at <b>DEFCON 34, Car Hacking Village CTF</b>, Las Vegas, USA, Aug, 2026 (AUTOCRYPT) </li>
+	<li> The 3th place at <b>DEFCON 33, Car Hacking Village CTF</b>, Las Vegas, USA, Aug, 2025 (AUTOCRYPT) </li>
+	<li> The 4th place at <b>DEFCON 32, Car Hacking Village CTF</b>, Las Vegas, USA, Aug, 2024 (AUTOCRYPT) </li>
+	<li> The 4th place at <b>DEFCON 31, Car Hacking Village CTF</b>, Las Vegas, USA, Aug, 2023 (AUTOCRYPT) </li>
+	<li> The 5th place at <b>DEFCON 30, Car Hacking Village CTF</b>, Las Vegas, USA, Aug, 2022 (AUTOCRYPT) </li>
+	<li> 1st place at Cyber Security Challenge Competition - Car Hacking, Ministry of Science and ICT, South Korea · Nov 2021 (AUTOCRYPT) </li>
+	<li> The 11th place at <b>DEFCON 25 CTF</b>, Las Vegas, USA, Aug, 2017 (hacking4danbi) </li>
+	<li> The 8th place at <b>DEFCON 19 CTF</b>, Las Vegas, USA, Aug, 2011 (PLUS) </li>
+	<li> Silver prize at KISA (Korea Information Security Agency) Hacking Defense Contest, Jul, 2011 
+	<a
+            href="http://ko.wikipedia.org/wiki/KISA_%ED%95%B4%ED%82%B9%EB%B0%A9%EC%96%B4%EB%8C%80%ED%9A%8C" target=_blank>[link]</a>
+	</li>
+	<li> The 3rd place at <b>DEFCON 17 CTF</b>, Las Vegas, USA, Aug, 2009 (PLUS) </li>
+	<li> The 2nd place at Wowhacker Corea Hacking Challenge, 2007  </li>
+	<li> Winner of POSTECH-KAIST Hacking Contest, Science War, 2007 </li>
+	<li> The 1st place at Wowhacker Corea Hacking Challenge, 2006 </li>
+	<li> Special prize at KISA (Korea Information Security Agency) Hacking Defense Contest, 2006</li>
+	<li> Winner of POSTECH-KAIST Hacking Contest, Science War, 2006 </li>
+	<li> The 9th place at HUST (Hongik University Security Team) Hacking Festival, 2006 </li>
+	<li> Winner of POSTECH-KAIST Hacking Contest, Science War, 2005 </li>
 
-<section aria-labelledby="h-honors">
-  <h2 id="h-honors">Honors &amp; Awards</h2>
-  <ul class="compact">
-    <li><strong>DEF CON Car Hacking Village CTF</strong> — <strong>1st (2026)</strong>, 3rd (2025), 4th (2024, 2023), and 5th (2022) with AUTOCRYPT</li>
-    <li><strong>DEF CON CTF Finals</strong> — <strong>3rd (2009)</strong> and 8th (2011) with PLUS; 11th (2017) with hacking4danbi</li>
-    <li><strong>Software-Defined Vehicle (SDV) Innovator</strong> — named by MotorTrend, 2024 <a class="tag" href="https://www.motortrend.com/events/2024-software-defined-vehicle-innovator-award-winners" target="_blank" rel="noopener noreferrer">[link]</a></li>
-    <li><strong>BMW Group Security Hall of Fame</strong> — listed in 2022 <a class="tag" href="https://www.bmwgroup.com/en/general/Security.html#accordion-8fea3b4aee-item-0c32d8e68a" target="_blank" rel="noopener noreferrer">[link]</a></li>
-    <li><strong>Cyber Security Challenge — Car Hacking</strong>, Ministry of Science and ICT — <strong>1st (2021)</strong> with AUTOCRYPT <a class="tag" href="https://www.inews24.com/view/1434161">[news]</a></li>
-    <li><strong>Wowhacker Corea Hacking Challenge</strong> — <strong>1st (2006)</strong> and 2nd (2007) with PLUS</li>
-  </ul>
-</section>
+<h2> Reported Vulnerabilities </h2>
+	<li>Vulnerability of BMW MGU21: Uncontrolled Resource Consumption (Hackerone)</li>
+	<li>Vulnerability of BMW MGU21: Improper Input Validation (Hackerone)</li>
+	<li>Vulnerability of BMW MGU21: Information Disclosure (Hackerone)</li>
 
-<section aria-labelledby="h-talks">
-  <h2 id="h-talks">Selected Talks</h2>
-  <ul class="compact">
-    <li>UDSonCAN Attacks: Discovering Safety-Critical Risks by Fuzzing 
-      <span class="tag">· DEF CON 32, Car Hacking Village, 2024</span>
-    </li>
-    <li>Automotive USB Fuzzing: How to Fuzzing USB in Vehicles to Discover the Real-World Vulnerabilities 
-      <span class="tag">· DEF CON 31, Car Hacking Village, 2023 
-      <a href="https://youtu.be/W_vQ5s1bB30?si=AkUwKzcKNAVA5Sc9" target="_blank" rel="noopener noreferrer">[youtube]</a>
-    </span>
-    </li>
-    <li>Automotive Ethernet Fuzzing: From purchasing ECU to SOME/IP fuzzing 
-      <span class="tag">· DEF CON 30, 2022 
-        <a href="https://www.youtube.com/watch?v=sJGJqpflEJI" target="_blank" rel="noopener noreferrer">[youtube]</a>
-      </span>
-    </li>
-    <li>Smart Black Box Fuzzing of UDS CAN 
-      <span class="tag">· DEF CON 30, Car Hacking Village, 2022 
-        <a href="https://youtu.be/TWYE85319u4?si=n6MjibgxQ3akF9rI" target="_blank" rel="noopener noreferrer">[youtube]</a>
-      </span>
-    </li>
-    <li>Breaking Pseudo-Random Number Generator in Ethereum Smart Contracts 
-      <span class="tag">· CODE BLUE 2018, Codegate 2019 
-        <a href="paper/Breaking_Pseudo-Random_Number_Generator_in_Ethereum_Smart_Contracts.pdf" target="_blank" rel="noopener noreferrer">[slides]</a>
-      </span>
-    </li>
-    <li>Introduction to Ethereum Smart Contract Vulnerabilities <span class="tag">· KimchiCon, 2018</span></li>
-  </ul>
-</section>
+	<li><a href="http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2018-14715" target=_blank><strong>CVE-2018-14715</strong></a>:
+        Vulnerability of Cryptogs smart contract (Ethereum game)</li></ul>
+	<li><a href="http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2018-13877" target=_blank><strong>CVE-2018-13877</strong></a>:
+        Vulnerability of MegaCryptoPolis smart contract (Ethereum game)</li></ul>
+	<li><a href="http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2018-12975" target=_blank><strong>CVE-2018-12975</strong></a>:
+        Vulnerability of Cryptosaga smart contract (Ethereum game)</li></ul>
+	<li><a href="http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2018-12885" target=_blank><strong>CVE-2018-12885</strong></a>:
+        Vulnerability of MyCryptoChamp smart contract (Ethereum game)</li></ul>
+	<li><a href="http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2018-12454" target=_blank><strong>CVE-2018-12454</strong></a>:
+        Vulnerability of 1000 Guess smart contract (Ethereum game)</li></ul>
+	<li><a href="http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2018-12056" target=_blank><strong>CVE-2018-12056</strong></a>:
+        Vulnerability of All For One smart contract (Ethereum game)</li></ul>
+	<li><a href="http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2018-11411" target=_blank><strong>CVE-2018-11411</strong></a>:
+        Vulnerability of DimonCoin(FUD) smart contract (Ethereum ERC20 token)</li></ul>
+	<li><a href="http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2018-10944" target=_blank><strong>CVE-2018-10944</strong></a>:
+        Vulnerability of ROC(aka Rasputin Online Coin) smart contract (Ethereum ERC20 token)</li></ul>
+	<li><a href="http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2018-10666" target=_blank><strong>CVE-2018-10666</strong></a>:
+        Vulnerability of IDEX Membership(IDXM) smart contract (Ethereum ERC20 token)</li></ul>
+	<li><a href="http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2018-10468" target=_blank><strong>CVE-2018-10468</strong></a>:
+        Vulnerability of UselessEthereumToken(UET) smart contract (Ethereum ERC20 token)</li></ul>
+	<li>16-664(KISA): Wifi-Router, Remote command execution in a daemon</li></ul>
+	<li>16-639(KISA): Wifi-Router, Remote command execution in a daemon</li></ul>
+	<li>16-514(KISA): Wifi-Router, Command execution in a web server daemon</li></ul>
+	<li>16-513(KISA): Wifi-Router, Command injection in a WPS configuration page</li></ul>
+	<li>16-510(KISA): Wifi-Router, Command injection in a firmware update page</li></ul>
+	<li>16-498(KISA): Wifi-Router, Command execution using a hidden web shell</li></ul>
+        *KISA = Korea Internet Security Agency<br>
+        <br>
+		<li>
+			BMW Recognition of security experts <a href="https://www.bmwgroup.com/en/general/Security.html#accordion-8fea3b4aee-item-0c32d8e68a"  target=_blink>[link]</a>
+		</li>
 
-<section aria-labelledby="h-vulns">
-  <h2 id="h-vulns">Reported Vulnerabilities</h2>
-  <ul class="compact">
-    <li><strong>BMW MGU21</strong> — 3 vulnerabilities; US$3,500 in bug bounty rewards via HackerOne</li>
-    <li><strong>Ethereum smart contracts</strong> — 10 CVEs across games and ERC-20 tokens
-      <div class="cve">
-        <a href="https://www.cve.org/CVERecord?id=CVE-2018-14715" target="_blank" rel="noopener noreferrer">CVE-2018-14715</a>,
-        <a href="https://www.cve.org/CVERecord?id=CVE-2018-13877" target="_blank" rel="noopener noreferrer">CVE-2018-13877</a>,
-        <a href="https://www.cve.org/CVERecord?id=CVE-2018-12975" target="_blank" rel="noopener noreferrer">CVE-2018-12975</a>,
-        <a href="https://www.cve.org/CVERecord?id=CVE-2018-12885" target="_blank" rel="noopener noreferrer">CVE-2018-12885</a>,
-        <a href="https://www.cve.org/CVERecord?id=CVE-2018-12454" target="_blank" rel="noopener noreferrer">CVE-2018-12454</a>,
-        <a href="https://www.cve.org/CVERecord?id=CVE-2018-12056" target="_blank" rel="noopener noreferrer">CVE-2018-12056</a>,
-        <a href="https://www.cve.org/CVERecord?id=CVE-2018-11411" target="_blank" rel="noopener noreferrer">CVE-2018-11411</a>,
-        <a href="https://www.cve.org/CVERecord?id=CVE-2018-10944" target="_blank" rel="noopener noreferrer">CVE-2018-10944</a>,
-        <a href="https://www.cve.org/CVERecord?id=CVE-2018-10666" target="_blank" rel="noopener noreferrer">CVE-2018-10666</a>,
-        <a href="https://www.cve.org/CVERecord?id=CVE-2018-10468" target="_blank" rel="noopener noreferrer">CVE-2018-10468</a>
-      </div>
-    </li>
-    <li><strong>Wi-Fi routers</strong> — 6 vulnerabilities reported through KISA (Korea Internet &amp; Security Agency)</li>
-  </ul>
-</section>
-
-<section aria-labelledby="h-media">
-  <h2 id="h-media">Media Coverage</h2>
-  <ul class="compact">
-    <li><div class="row"><span><strong>The Elec</strong> — Interview on automotive cybersecurity and Physical AI <a class="tag" href="https://www.thelec.kr/news/articleView.html?idxno=59684" target="_blank" rel="noopener noreferrer">[link]</a></span><span class="date">Jul. 2026</span></div></li>
-    <li><div class="row"><span><strong>POSTECH Admissions Office</strong> (YouTube) — Interview on automotive cybersecurity research with a live hacking demo <a class="tag" href="https://youtu.be/hGz9OLNP3K0?t=114" target="_blank" rel="noopener noreferrer">[video]</a></span><span class="date">Jun. 2026</span></div></li>
-    <li><div class="row"><span><strong>POSTECH</strong> (YouTube) — Featured in the Graduate Career Story series <a class="tag" href="https://www.youtube.com/watch?v=5CzJTJ7gcEs" target="_blank" rel="noopener noreferrer">[video]</a></span><span class="date">Jul. 2024</span></div></li>
-  </ul>
-</section>
-
+<h2> Media Coverage </h2>
+	<li>
+		The Elec Featured interview on automotive cybersecurity and Physical AI, Jul. 2026
+		<a href="https://www.thelec.kr/news/articleView.html?idxno=59684" target=_blank>[link]</a>
+	</li>
+	<li>
+		POSTECH Admissions Office (YouTube) — Featured interview on automotive cybersecurity research and live hacking demo, June. 2026
+		<a href="https://youtu.be/hGz9OLNP3K0?si=K4treWlUUuXmq7He&t=113" target=_blank>[link]</a>
+	</li>
+	<li>
+		POSTECH Graduate Career Story, Jul. 2024
+		<a href="https://www.youtube.com/watch?v=5CzJTJ7gcEs" target=_blank>[link]</a>
+	</li>
+	<li>
+		Named a 2024 MOTORTREND SDV Inovator, Jan. 2024
+		<a href="https://www.etnews.com/20240111000069" target=_blank>[link]</a>
+		
+	</li>
+	<li> Inside the world of the people keeping “smart” transportation safe, Jul. 2021
+		<a href="https://electricautonomy.ca/2021/07/13/autocrypt-white-hat-hacker-interview/" target=_blank>[link]</a>
+	</li>
+	<li>
+		Interviewed on "전기차한잔" (YouTube) about the role and career of an white hacker, May. 2021
+		<a href="https://youtu.be/9myvKpei6GU?si=46I8f1lGd2RVw_x1" target=_blank>[link]</a>
+	</li>
+	<li> POSTECH Times Interview, April. 11, 2012
+		<a href="http://times.postech.ac.kr/news/articleView.html?idxno=6068" target=_blank>[link]</a>
+	</li>
+	<li>Dailysecu news Interview for DEFCON CTF 2011, Aug, 18, 2011 (team PLUS)
+		<a href="https://www.dailysecu.com/news/articleView.html?idxno=434" target=_blank>[link]</a>
+	</li>
+	<li> Boannews Interview for DEFCON CTF 2009, Aug. 11, 2009 (team PLUS)
+		<a href="http://www.boannews.com/media/view.asp?idx=17439&amp;kind=1" target=_blank>[link]</a>
+	</li>
+	<li> Ahnlab Interview for PLUS, Jan. 2007
+		<a href="http://sabo.ahnlab.com/200701/ahn_05_02.shtml" target=_blank>[link]</a>
+	</li>
+	<li> PCLove Interview for POSTECH-KAIST hacking war, Nov. 2005
+		<a href="img/pclove_1.jpg" target=_blank>[link1]</a>
+		<a href="img/pclove_2.jpg" target=_blank>[link2]</a>
+	</li>
+	<!--
+	<ul><li> 포항공대신문 인터뷰, April. 11, 2012 </li></ul>
+    <ul><li> 포항공대 PLUS, 데프콘 CTF 2011 참가 후기, KISA 데일리시큐, Aug, 18, 2011 </li></ul>
+    <ul><li> 전세계에 대한민국 해커 위상 드높인 포스텍 'PLUS', 보안 뉴스, Aug. 11, 2009</li></ul>
+    <ul><li> 보안동아리 탐방. 포항공대 'PLUS'. 보안에 대한 관심 'PLUS'열정으로 시작하다, 보안세상, Jan. 2007</li></ul>
+    <ul><li> 포항공대와 카이스트의 해킹 전쟁, PC 사랑, Nov. 2005</li></ul>
+	-->
+<hr>
+<br>
 </body>
 </html>
+
+
